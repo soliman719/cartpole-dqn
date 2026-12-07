@@ -1,6 +1,7 @@
 # Everything the notebook imports (Python 3.10+).
 torch>=2.2
 gymnasium>=0.29
+pygame-ce>=2.4  # gymnasium renders CartPole through pygame; the GIF cells need it
 numpy>=1.26
 pandas>=2.0
 matplotlib>=3.8
