@@ -1,0 +1,9 @@
+# Everything the notebook imports (Python 3.10+).
+torch>=2.2
+gymnasium>=0.29
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+imageio>=2.34
+ipython>=8.0
+jupyter>=1.0
